@@ -1,0 +1,29 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.vscode/
+
+# Downloaded model weights and local runtime data
+*.gguf
+*.safetensors
+.lmstudio/
+models/
+
+# Downloaded reference copy with third-party imagery
+/reference_article.pdf
+
+# Local original FineWeb evidence and reversible derivatives
+/fineweb_sample.json
+/fineweb_corpus.txt
+/fineweb_bits.txt
+/fineweb_bytes.txt
+/fineweb_tokens.txt
+/corpus_completions.txt
+/fineweb_run/regenerated_tokens.txt
+/fineweb_run/model.pt
+/fineweb_run/samples.txt
+/fineweb_run/TRAINING_REPORT.md

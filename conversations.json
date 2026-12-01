@@ -1,0 +1,44 @@
+[
+  {
+    "question": "I want to start doing astrophotography as a hobby, any suggestions what could i do?",
+    "answer": "buy a telescope\ngo to the planetarium\nbuy a specificaly designed star catching camera",
+    "language": "en",
+    "source": {
+      "dataset": "OpenAssistant/oasst1",
+      "split": "train",
+      "question_message_id": "7cce4047-8f87-42c4-9d75-a590c02be5b1",
+      "answer_message_id": "71f2a9a0-bf13-477c-87bc-347b190f2fa0",
+      "answer_parent_id": "7cce4047-8f87-42c4-9d75-a590c02be5b1",
+      "question_row_index": 37,
+      "answer_row_index": 44
+    }
+  },
+  {
+    "question": "Is SEO relevant in 2023?",
+    "answer": "Yes it is. Although, it is declining in popularity since the introduction of Large Language Models (LLMs) and their explosion onto the scene. They have taken the internet by storm. Even google has had a hard time keeping up.",
+    "language": "en",
+    "source": {
+      "dataset": "OpenAssistant/oasst1",
+      "split": "train",
+      "question_message_id": "9e6d4d10-290b-4d0f-8368-c3ae83328b9c",
+      "answer_message_id": "3bc4b415-6f7d-43e9-9f08-2732b588576d",
+      "answer_parent_id": "9e6d4d10-290b-4d0f-8368-c3ae83328b9c",
+      "question_row_index": 76,
+      "answer_row_index": 78
+    }
+  },
+  {
+    "question": "Can you give me an example of a python script that opens an api point and serves a string?",
+    "answer": "Here's a simple example of a Flask server in Python which creates an endpoint which sends a string back to a user:\n\n```\nfrom flask import Flask, request\n\napp = Flask(__name__)\n\n@app.route('/', methods=['POST'])\ndef echo():\n    request_body = request.get_json(force=True)\n    return request_body['input']\n\napp.run(port=3000)\n```\n\nThis application can be tested with curl as:\n```\ncurl -X POST -H 'Content-Type: application/json' -d '{\"input\": \"Hello server\"}' http://127.0.0.1:3000/\n```",
+    "language": "en",
+    "source": {
+      "dataset": "OpenAssistant/oasst1",
+      "split": "train",
+      "question_message_id": "710feb81-be4c-4fde-9a3b-7fa5df007d53",
+      "answer_message_id": "74565b93-672e-4430-92c8-86e7c281a58f",
+      "answer_parent_id": "710feb81-be4c-4fde-9a3b-7fa5df007d53",
+      "question_row_index": 58,
+      "answer_row_index": 63
+    }
+  }
+]

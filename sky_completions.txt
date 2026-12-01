@@ -1,0 +1,3 @@
+Beginning: The sky is
+Prompt token IDs: [976, 17307, 382]
+Cannot generate completions for 'The sky is'. Prompt tokens absent from the checkpoint vocabulary: 17307 (b' sky').
